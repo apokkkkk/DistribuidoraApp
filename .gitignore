@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local config
+local.properties
+
+# Logs y OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Firebase (si el repo es público, no lo subas)
+app/google-services.json
+
+
